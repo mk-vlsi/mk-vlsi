@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mukesh Kushwaha 👋  
 
-<!--
-**mk-vlsi/mk-vlsi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech ECE Student (3rd Year) | CSJM University, Kanpur  
+💡 Aspiring VLSI / RTL Design Engineer  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Verilog HDL  
+- Digital Electronics  
+- Vivado | ModelSim | LTspice  
+- Basic FPGA & Arduino  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Current Focus
+- RTL Design using Verilog  
+- FSM Design & Simulation  
+- Digital Circuit Projects  
+- Preparing for VLSI Roles  
+
+## 🛠️ Projects (Ongoing)
+🔹 Verilog Counter  
+🔹 FSM (Traffic Light Controller)  
+🔹 ALU Design  
+
+## 📈 Goals
+- Build strong VLSI project portfolio  
+- Crack internship in VLSI/Embedded domain  
+- Master RTL Design & FPGA  
+
+## 📫 Contact
+📧 km209792@gmail.com  
+
+⭐ “Building logic that powers the future chips”
